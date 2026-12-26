@@ -1,0 +1,51 @@
+{
+  "character-artist": {
+    "repository": "arjun988/blender-skills",
+    "revision": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+    "path": ".claude/skills/character-artist",
+    "distribution": "vendored",
+    "files": {
+      "SKILL.md": "e454d9d64f97d31b654dd73918b101d1eb4bf554",
+      "references/body-proportions.md": "c06a24ff9440839489ef69ab814e688189099ea6",
+      "references/facial-topology.md": "73922a3eb645e24aab1988f02d1a4697f4942cf6"
+    }
+  },
+  "dump-collect": {
+    "repository": "dotnet/skills",
+    "revision": "33c0c744b09ba5c8c0f73b0ec12cbedbc8806412",
+    "path": "plugins/dotnet-diag/skills/dump-collect",
+    "distribution": "vendored",
+    "files": {
+      "SKILL.md": "3b499e0346c12df900d3032a20499eddfecf8725",
+      "references/container-dumps.md": "65574dcd4645b18f14cb8ac586af9147be956070",
+      "references/coreclr-dumps.md": "754dca1d6360965139df33d22f14e866c86dc00f",
+      "references/nativeaot-dumps.md": "8ccbc52c6429faa5c50e9e2ebb9d0765bf6bfac4"
+    }
+  },
+  "dotnet-trace-collect": {
+    "repository": "dotnet/skills",
+    "revision": "33c0c744b09ba5c8c0f73b0ec12cbedbc8806412",
+    "path": "plugins/dotnet-diag/skills/dotnet-trace-collect",
+    "distribution": "vendored",
+    "files": {
+      "SKILL.md": "d2ad26b2039cbd901ca0c6311f4a3304dd555174",
+      "references/dotnet-monitor.md": "bb8b38cf99bc6626ece146630c098fe146a98ce4",
+      "references/dotnet-trace-collect-linux.md": "a83e57c8ded8d339f5127828441289720e96e2ff",
+      "references/dotnet-trace-collect.md": "9c10c94ce5e90d8e8053dc9c45d7148539c133ab",
+      "references/perfcollect.md": "820476dd79149c347fb183e5be1fad19bb4e702d",
+      "references/perfview.md": "6760f9d4e58ef8be6f24faefe208d5561134d9d8"
+    }
+  },
+  "tripo-studio-mcp": {
+    "repository": "Tripo-Developer/Tripo-Studio-MCP",
+    "revision": "8f3e69a631a47b9ff9b9b80918e7af49536d7519",
+    "path": "skills/tripo-studio-mcp",
+    "distribution": "upstream-only",
+    "files": {
+      "SKILL.md": "3eb8470aeaf0f96e75288630542f23d087c02e31",
+      "references/credit-rules.md": "584cfd453e70d6d73d12fa6888a5696a9c089bb1",
+      "references/delivery.md": "7efe85aee5602e19294be7f2e75b40697150b1c2",
+      "references/workflows.md": "5ecf4be3bb93141f2995d0f370d316b0dec095cb"
+    }
+  }
+}

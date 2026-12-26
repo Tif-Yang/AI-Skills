@@ -1,0 +1,4 @@
+interface:
+  display_name: "Worktree Handoff"
+  short_description: "Review Git worktree state before transferring a task"
+  default_prompt: "Use $worktree-handoff to prepare a read-only transfer note for this checkout."

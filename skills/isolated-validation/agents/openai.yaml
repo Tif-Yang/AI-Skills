@@ -1,0 +1,4 @@
+interface:
+  display_name: "Isolated Validation"
+  short_description: "Test changes against disposable sample data"
+  default_prompt: "Use $isolated-validation to check a change without touching live data."
