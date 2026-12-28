@@ -47,5 +47,83 @@
       "references/delivery.md": "7efe85aee5602e19294be7f2e75b40697150b1c2",
       "references/workflows.md": "5ecf4be3bb93141f2995d0f370d316b0dec095cb"
     }
+  },
+  "potato-blindspots": {
+    "repository": "Chee-0806/potato-skills",
+    "revision": "87ef4584b934772a7eaeb3d6ecc2b9407fa611e8",
+    "path": "skills/potato-blindspots",
+    "distribution": "upstream-only",
+    "files": {
+      "SKILL.md": "a854b88c76f366f9a8a22510d6aa97c57435375a"
+    }
+  },
+  "potato-no-patch": {
+    "repository": "Chee-0806/potato-skills",
+    "revision": "87ef4584b934772a7eaeb3d6ecc2b9407fa611e8",
+    "path": "skills/potato-no-patch",
+    "distribution": "upstream-only",
+    "files": {
+      "SKILL.md": "6326a2d20557be5fa1cfa8cd8fab955b4c76d00b"
+    }
+  },
+  "potato-plain-first": {
+    "repository": "Chee-0806/potato-skills",
+    "revision": "87ef4584b934772a7eaeb3d6ecc2b9407fa611e8",
+    "path": "skills/potato-plain-first",
+    "distribution": "upstream-only",
+    "files": {
+      "SKILL.md": "67fd2e79aab8e31bcfb472901502cf3d315b06e8"
+    }
+  },
+  "potato-restate": {
+    "repository": "Chee-0806/potato-skills",
+    "revision": "87ef4584b934772a7eaeb3d6ecc2b9407fa611e8",
+    "path": "skills/potato-restate",
+    "distribution": "upstream-only",
+    "files": {
+      "SKILL.md": "35a912c683d9f15a1a8f2eb4766906df0fa4338b"
+    }
+  },
+  "potato-save-skill": {
+    "repository": "Chee-0806/potato-skills",
+    "revision": "87ef4584b934772a7eaeb3d6ecc2b9407fa611e8",
+    "path": "skills/potato-save-skill",
+    "distribution": "upstream-only",
+    "files": {
+      "SKILL.md": "9e908bb38b78e0eeba85cfdb25644a612c26df52"
+    }
+  },
+  "potato-simplify": {
+    "repository": "Chee-0806/potato-skills",
+    "revision": "87ef4584b934772a7eaeb3d6ecc2b9407fa611e8",
+    "path": "skills/potato-simplify",
+    "distribution": "upstream-only",
+    "files": {
+      "SKILL.md": "6524dae34aacb41ccc34d238c754473ebfba1e95"
+    }
+  },
+  "potato-verify": {
+    "repository": "Chee-0806/potato-skills",
+    "revision": "87ef4584b934772a7eaeb3d6ecc2b9407fa611e8",
+    "path": "skills/potato-verify",
+    "distribution": "upstream-only",
+    "files": {
+      "SKILL.md": "604882d7785f7206a2d6a46560b956919fa9ffa4"
+    }
+  },
+  "poteto-method": {
+    "repository": "mrtransition/poteto-method",
+    "revision": "e0872ef2535523370b1d690f44f633eaf788197b",
+    "path": ".",
+    "distribution": "upstream-only",
+    "files": {
+      "references/01-briefing.md": "a6fff6035a92c3844b4a03d4aa74963add59b324",
+      "references/02-prompting.md": "964fd1fe8d2ec7b208452c67b8900801ca918f8e",
+      "references/03-verification.md": "2adf764345954f72e08926bf08767728265fbfbc",
+      "references/04-hardening.md": "7a7585b97b6a984dbad099a580f22d9bd36aed3a",
+      "references/05-non-coders.md": "d57f02c20acab13525c0135be2747acb615f5c3b",
+      "references/06-prompts.md": "497a3845e176b9a3fe6078efdad1a0fd1eab5bed",
+      "SKILL.md": "8cfb41e43e8fc676e01f58588b3011d29273b203"
+    }
   }
 }

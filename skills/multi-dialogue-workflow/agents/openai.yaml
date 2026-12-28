@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi-Dialogue Workflow"
+  short_description: "Define ownership for a shared change and its review"
+  default_prompt: "Use $multi-dialogue-workflow to divide one change between an implementer and a reviewer without overlapping edits."

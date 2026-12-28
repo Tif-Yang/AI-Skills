@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Lead Orchestration"
+  short_description: "Track project phases, dependencies and decisions"
+  default_prompt: "Use $project-lead-orchestration to review the active phases and identify what can proceed safely."
