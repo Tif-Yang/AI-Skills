@@ -1,0 +1,4 @@
+interface:
+  display_name: "Surface Detail Review"
+  short_description: "Choose a material or mesh using controlled views"
+  default_prompt: "Use $surface-detail-review to compare surface detail and geometry for a product render."

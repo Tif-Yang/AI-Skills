@@ -10,6 +10,7 @@ A portable collection of agent instructions for parallel development, reproducib
 | Test a stateful change on a disposable copy | [Isolated validation](skills/isolated-validation/SKILL.md) | Original |
 | Split one change between a writer and a reviewer | [Multi-dialogue workflow](skills/multi-dialogue-workflow/SKILL.md) | Original |
 | Coordinate milestones across several workstreams | [Project lead orchestration](skills/project-lead-orchestration/SKILL.md) | Original |
+| Compare surface detail and geometry at delivery size | [Surface detail review](skills/surface-detail-review/SKILL.md) | Original |
 | Plan character topology and modeling | [Character artist](vendor/character-artist/SKILL.md) | [Blender Skills](https://github.com/arjun988/blender-skills), MIT |
 | Choose a performance capture method | [Trace collection](vendor/dotnet-trace-collect/SKILL.md) | [.NET Skills](https://github.com/dotnet/skills), MIT |
 | Prepare crash diagnostics | [Dump collection](vendor/dump-collect/SKILL.md) | [.NET Skills](https://github.com/dotnet/skills), MIT |

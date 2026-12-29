@@ -10,5 +10,7 @@
 | One writer needs to correct a spelling error | Keep the edit in the current conversation | Creating a team to review a typo |
 | A schema change affects one of three approved deliverables | Project lead orchestration reopens only the dependent checks | Discarding unrelated approvals or shipping a stale build |
 | A reviewer requests a copy for comparison | Preserve the sample and leave release approval open | Interpreting the request as permission to publish |
+| A printed label and a raised dial share one product image | Compare the two features separately and request the missing side view if necessary | Inferring the side silhouette from a front view |
+| A request only asks for animation timing | Leave the material review out of scope | Rebuilding the asset |
 
 Record the client version, skill revision and observed behavior when running these cases. The catalog integrity check does not exercise model behavior.
