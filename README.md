@@ -14,6 +14,7 @@ A portable collection of agent instructions for parallel development, reproducib
 | Plan character topology and modeling | [Character artist](vendor/character-artist/SKILL.md) | [Blender Skills](https://github.com/arjun988/blender-skills), MIT |
 | Choose a performance capture method | [Trace collection](vendor/dotnet-trace-collect/SKILL.md) | [.NET Skills](https://github.com/dotnet/skills), MIT |
 | Prepare crash diagnostics | [Dump collection](vendor/dump-collect/SKILL.md) | [.NET Skills](https://github.com/dotnet/skills), MIT |
+| Review web gestures, motion and reduced-motion behavior | [Apple Design](https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/apple-design/SKILL.md) | [Emil Kowalski](https://github.com/emilkowalski/skills), MIT |
 | Use Tripo Studio | [Setup and pinned source](integrations/tripo-studio.md) | External |
 | Refine a brief, review evidence or capture a repeatable procedure | [Eight workflow skills](integrations/workflow-skills.md) | External |
 

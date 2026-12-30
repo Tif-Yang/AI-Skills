@@ -125,5 +125,14 @@
       "references/06-prompts.md": "497a3845e176b9a3fe6078efdad1a0fd1eab5bed",
       "SKILL.md": "8cfb41e43e8fc676e01f58588b3011d29273b203"
     }
+  },
+  "apple-design": {
+    "repository": "emilkowalski/skills",
+    "revision": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+    "path": "skills/apple-design",
+    "distribution": "upstream-only",
+    "files": {
+      "SKILL.md": "3dac1617246b19928a029be06c31c1a727aac8a9"
+    }
   }
 }
